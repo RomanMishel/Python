@@ -3,4 +3,4 @@ def find_difference(a, b):
     
     total_b = b[0] * b[1] * b[2]
     
-    return total_a - total_b
+    return abs(total_a - total_b)
